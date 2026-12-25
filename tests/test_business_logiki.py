@@ -1,4 +1,5 @@
-from business_logika import *
+from business_logika import Logika, Zayavka
+
 
 #POST /expense-requests с
 #{"id":"e1","department":"sales","amount":7000}
