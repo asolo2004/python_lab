@@ -9,17 +9,25 @@
 Windows (cmd)
 
 git clone https://github.com/asolo2004/python_lab.git
+
 cd python_lab
+
 python -m venv .venv
+
 .venv\Scripts\activate
+
 pip install -r requirements-dev.txt
 
 Linux / macOS
 
 git clone https://github.com/asolo2004/python_lab.git
+
 cd python_lab
+
 python3 -m venv .venv
+
 source .venv/bin/activate
+
 pip install -r requirements-dev.txt
 
 Запуск
