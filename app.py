@@ -1,12 +1,15 @@
-from business_logika import *
-import os, json
-from fastapi import FastAPI, Body, HTTPException
+import json
+import os
+
+from fastapi import Body, FastAPI, HTTPException
+
+from business_logika import Logika, Zayavka
+
 config_path = os.environ.get("APP_CONFIG")
 if config_path is None:
     config_path = os.path.join(os.path.dirname(__file__), 'examples','config.json')
-file = open(config_path)
-l = Logika(json.load(file))
-file.close()
+with open(config_path) as f:
+    l = Logika(json.load(f))
 
 
 app = FastAPI()

@@ -1,10 +1,9 @@
 # Тесты на приложение, повторяют тесты на бизнес-логику + тесты на ввод
 import pytest
 from fastapi.testclient import TestClient
-from business_logika import *
+
 import app
-
-
+from business_logika import Logika
 
 
 @pytest.fixture
